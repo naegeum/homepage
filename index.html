@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>유로상사 - EURO TRADING CO.</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <a href="#hero">
+          <span class="logo-text">EURO <span class="logo-accent">TRADING</span></span>
+          <span class="logo-sub">유로상사</span>
+        </a>
+      </div>
+      <nav class="nav-desktop">
+        <ul>
+          <li><a href="#about">회사소개</a></li>
+          <li><a href="#products">제품/서비스</a></li>
+          <li><a href="#industries">취급분야</a></li>
+          <li><a href="#partners">거래처</a></li>
+          <li><a href="#contact">문의하기</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="mobileNav">
+      <ul>
+        <li><a href="#about">회사소개</a></li>
+        <li><a href="#products">제품/서비스</a></li>
+        <li><a href="#industries">취급분야</a></li>
+        <li><a href="#partners">거래처</a></li>
+        <li><a href="#contact">문의하기</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SLIDER ===== -->
+  <section id="hero">
+    <div class="slider">
+      <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1920&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">신뢰와 품질의 파트너</p>
+          <h1>글로벌 무역의<br /><strong>새로운 기준</strong></h1>
+          <p class="slide-desc">유럽·아시아·국내를 잇는 종합 무역 솔루션<br />유로상사가 함께합니다.</p>
+          <a href="#products" class="btn-primary">제품 보기</a>
+          <a href="#contact" class="btn-outline">문의하기</a>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1565378409001-eb19c6c77ec9?w=1920&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">산업용 소재 전문</p>
+          <h1>최고 품질의<br /><strong>산업 소재 공급</strong></h1>
+          <p class="slide-desc">엄선된 해외 파트너사와의 협력으로<br />최상의 산업용 소재를 공급합니다.</p>
+          <a href="#products" class="btn-primary">자세히 보기</a>
+          <a href="#contact" class="btn-outline">상담 요청</a>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1553413077-190dd305871c?w=1920&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">빠른 납기 · 안정적 공급망</p>
+          <h1>신속하고 안정적인<br /><strong>공급 네트워크</strong></h1>
+          <p class="slide-desc">20년 이상의 무역 경험과 글로벌 네트워크로<br />안정적인 공급망을 보장합니다.</p>
+          <a href="#about" class="btn-primary">회사 소개</a>
+          <a href="#contact" class="btn-outline">문의하기</a>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots" id="sliderDots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <section id="stats">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-num" data-target="20">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">업력 (년)</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="500">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">거래 기업</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+        <span class="stat-label">해외 파트너사</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+        <span class="stat-label">고객 만족도</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://plus.unsplash.com/premium_photo-1713200811001-af93d0dcdfc2?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="방산분말 제품" />
+          <div class="about-badge">
+            <strong>Since</strong>
+            <span>2004</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-tag">ABOUT US</p>
+          <h2 class="section-title">유로상사를 소개합니다</h2>
+          <p class="about-desc">
+            유로상사는 2004년 설립 이래, 유럽 및 아시아 주요 제조사와의 긴밀한 협력을 바탕으로
+            국내 산업계에 고품질 제품과 솔루션을 공급해온 종합 무역 전문기업입니다.
+          </p>
+          <p class="about-desc">
+            화학소재, 산업용 부품, 안전용품, 전자부품 등 다양한 분야에서
+            최적의 제품을 소싱하고 안정적으로 공급함으로써 고객사의 경쟁력 향상에 기여하고 있습니다.
+          </p>
+          <ul class="about-features">
+            <li><i class="fas fa-check-circle"></i> ISO 9001 품질경영시스템 인증</li>
+            <li><i class="fas fa-check-circle"></i> 20년 이상 무역 전문 경험</li>
+            <li><i class="fas fa-check-circle"></i> 유럽·아시아 30개 이상 파트너사 보유</li>
+            <li><i class="fas fa-check-circle"></i> 맞춤형 소싱 및 컨설팅 제공</li>
+          </ul>
+          <a href="#contact" class="btn-primary">상담 문의</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">PRODUCTS & SERVICES</p>
+        <h2 class="section-title">제품 및 서비스</h2>
+        <p class="section-desc">유로상사는 다양한 산업 분야에 최적화된 제품을 공급합니다.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-icon"><i class="fas fa-flask"></i></div>
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600&q=80" alt="화학소재" />
+          <div class="product-info">
+            <h3>화학 소재</h3>
+            <p>산업용 화학소재, 특수 코팅제, 계면활성제 등 유럽 선도 브랜드 제품 공급</p>
+            <a href="#contact" class="product-link">문의하기 <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icon"><i class="fas fa-cogs"></i></div>
+          <img src="https://images.unsplash.com/photo-1565379980982-1d7b89f55e11?w=600&q=80" alt="산업용 부품" />
+          <div class="product-info">
+            <h3>산업용 부품</h3>
+            <p>고정밀 기계 부품, 유압/공압 부품, 베어링 및 체결 부품 전문 수입 공급</p>
+            <a href="#contact" class="product-link">문의하기 <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icon"><i class="fas fa-hard-hat"></i></div>
+          <img src="https://images.unsplash.com/photo-1618090584126-129cd1f3fbae?w=600&q=80" alt="안전용품" />
+          <div class="product-info">
+            <h3>안전 용품</h3>
+            <p>CE인증 산업용 안전장갑, 보호복, 호흡기 보호구 등 안전 솔루션 공급</p>
+            <a href="#contact" class="product-link">문의하기 <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icon"><i class="fas fa-microchip"></i></div>
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80" alt="전자부품" />
+          <div class="product-info">
+            <h3>전자 부품</h3>
+            <p>커넥터, 센서, 제어 모듈 등 유럽산 전자부품 및 계측장비 수입 공급</p>
+            <a href="#contact" class="product-link">문의하기 <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icon"><i class="fas fa-truck"></i></div>
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=600&q=80" alt="무역 대행" />
+          <div class="product-info">
+            <h3>무역 대행</h3>
+            <p>수출입 통관, 물류 관리, 관세 컨설팅 등 원스톱 무역 대행 서비스</p>
+            <a href="#contact" class="product-link">문의하기 <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icon"><i class="fas fa-search"></i></div>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80" alt="소싱 컨설팅" />
+          <div class="product-info">
+            <h3>소싱 컨설팅</h3>
+            <p>해외 우수 제조사 발굴, 제품 품질 검증, 가격 협상 등 맞춤 소싱 서비스</p>
+            <a href="#contact" class="product-link">문의하기 <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDUSTRIES ===== -->
+  <section id="industries">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">INDUSTRIES</p>
+        <h2 class="section-title">취급 산업 분야</h2>
+        <p class="section-desc">다양한 산업 분야에 특화된 제품과 솔루션을 제공합니다.</p>
+      </div>
+      <div class="industries-grid">
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-industry"></i><span>제조업</span></div>
+          </div>
+        </div>
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-plane"></i><span>항공·방위</span></div>
+          </div>
+        </div>
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1576669801820-a9ab287ac2d1?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-heartbeat"></i><span>의료·제약</span></div>
+          </div>
+        </div>
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-bolt"></i><span>에너지·환경</span></div>
+          </div>
+        </div>
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-car"></i><span>자동차</span></div>
+          </div>
+        </div>
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-laptop-code"></i><span>전자·반도체</span></div>
+          </div>
+        </div>
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-hard-hat"></i><span>건설·인프라</span></div>
+          </div>
+        </div>
+        <div class="industry-item">
+          <div class="industry-img" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80')">
+            <div class="industry-overlay"></div>
+            <div class="industry-label"><i class="fas fa-ship"></i><span>조선·해양</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section id="why">
+    <div class="why-bg">
+      <div class="container">
+        <div class="section-header light">
+          <p class="section-tag">WHY EURO TRADING</p>
+          <h2 class="section-title">유로상사를 선택하는 이유</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-icon"><i class="fas fa-globe"></i></div>
+            <h3>글로벌 네트워크</h3>
+            <p>유럽 및 아시아 30개국 이상의 검증된 파트너사 네트워크를 보유하고 있습니다.</p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>품질 보증</h3>
+            <p>모든 제품은 엄격한 품질 검증 프로세스를 통해 최고의 품질만을 공급합니다.</p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+            <h3>신속한 납기</h3>
+            <p>최적화된 물류 시스템으로 빠르고 안정적인 납기를 보장합니다.</p>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="fas fa-headset"></i></div>
+            <h3>전문 상담 지원</h3>
+            <p>분야별 전문 담당자가 제품 선정부터 통관까지 전 과정을 지원합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTNERS ===== -->
+  <section id="partners">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">PARTNERS</p>
+        <h2 class="section-title">주요 거래처 및 파트너사</h2>
+        <p class="section-desc">세계 유수의 기업들과 함께합니다.</p>
+      </div>
+      <div class="partners-track-wrap">
+        <div class="partners-track" id="partnersTrack">
+          <div class="partner-logo">SIEMENS</div>
+          <div class="partner-logo">BOSCH</div>
+          <div class="partner-logo">ABB</div>
+          <div class="partner-logo">BASF</div>
+          <div class="partner-logo">HENKEL</div>
+          <div class="partner-logo">3M</div>
+          <div class="partner-logo">PARKER</div>
+          <div class="partner-logo">SCHNEIDER</div>
+          <div class="partner-logo">SIEMENS</div>
+          <div class="partner-logo">BOSCH</div>
+          <div class="partner-logo">ABB</div>
+          <div class="partner-logo">BASF</div>
+          <div class="partner-logo">HENKEL</div>
+          <div class="partner-logo">3M</div>
+          <div class="partner-logo">PARKER</div>
+          <div class="partner-logo">SCHNEIDER</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">CONTACT US</p>
+        <h2 class="section-title">문의하기</h2>
+        <p class="section-desc">제품 및 서비스에 대한 문의는 언제든지 연락 주세요.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>주소</strong>
+              <p>서울특별시 강남구 테헤란로 123, 유로빌딩 5층</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>전화</strong>
+              <p>02-1234-5678</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-fax"></i></div>
+            <div>
+              <strong>팩스</strong>
+              <p>02-1234-5679</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>이메일</strong>
+              <p>info@euro-trading.co.kr</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>업무시간</strong>
+              <p>월~금 09:00 – 18:00 (토·일·공휴일 휴무)</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>회사명 <span>*</span></label>
+              <input type="text" placeholder="회사명을 입력하세요" required />
+            </div>
+            <div class="form-group">
+              <label>담당자명 <span>*</span></label>
+              <input type="text" placeholder="성함을 입력하세요" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>연락처 <span>*</span></label>
+              <input type="tel" placeholder="010-0000-0000" required />
+            </div>
+            <div class="form-group">
+              <label>이메일</label>
+              <input type="email" placeholder="example@company.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>문의 분야</label>
+            <select>
+              <option value="">분야를 선택하세요</option>
+              <option>화학 소재</option>
+              <option>산업용 부품</option>
+              <option>안전 용품</option>
+              <option>전자 부품</option>
+              <option>무역 대행</option>
+              <option>소싱 컨설팅</option>
+              <option>기타</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>문의 내용 <span>*</span></label>
+            <textarea placeholder="문의하실 내용을 자세히 입력해 주세요." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">문의 보내기 <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <span class="logo-text">EURO <span class="logo-accent">TRADING</span></span>
+          <p>신뢰와 품질로 고객과 함께 성장하는<br />종합 무역 전문 기업 유로상사입니다.</p>
+        </div>
+        <div class="footer-links">
+          <h4>바로가기</h4>
+          <ul>
+            <li><a href="#about">회사소개</a></li>
+            <li><a href="#products">제품/서비스</a></li>
+            <li><a href="#industries">취급분야</a></li>
+            <li><a href="#contact">문의하기</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>연락처</h4>
+          <p><i class="fas fa-phone-alt"></i> 02-1234-5678</p>
+          <p><i class="fas fa-envelope"></i> info@euro-trading.co.kr</p>
+          <p><i class="fas fa-map-marker-alt"></i> 서울 강남구 테헤란로 123</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 유로상사 (EURO TRADING CO.). All rights reserved.</p>
+        <p>사업자등록번호: 123-45-67890 | 대표: 홍길동</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#hero" class="scroll-top" id="scrollTop"><i class="fas fa-chevron-up"></i></a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
